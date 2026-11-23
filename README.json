@@ -136,8 +136,8 @@
             "id": 73328905,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-22T11:35:09Z",
-            "open_issues": 1262,
+            "last_commit": "2026-11-23T11:36:00Z",
+            "open_issues": 1263,
             "owner": "pytorch",
             "repo": "vision",
             "stars": 18026,
@@ -185,7 +185,7 @@
             "open_issues": 30,
             "owner": "liuzhuang13",
             "repo": "DenseNet",
-            "stars": 4871,
+            "stars": 4872,
             "topics": [
               "deep-learning"
             ]
@@ -277,7 +277,7 @@
             "open_issues": 279,
             "owner": "tensorflow",
             "repo": "tfjs-models",
-            "stars": 14814,
+            "stars": 14812,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -439,7 +439,7 @@
             "open_issues": 138,
             "owner": "google-research",
             "repo": "vision_transformer",
-            "stars": 12779,
+            "stars": 12781,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -481,7 +481,7 @@
             "open_issues": 41,
             "owner": "whai362",
             "repo": "PVT",
-            "stars": 1906,
+            "stars": 1907,
             "topics": [
               "backbone",
               "detection",
@@ -633,7 +633,7 @@
             "open_issues": 57,
             "owner": "facebookresearch",
             "repo": "ConvNeXt",
-            "stars": 6409,
+            "stars": 6408,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -890,7 +890,7 @@
             "open_issues": 331,
             "owner": "facebookresearch",
             "repo": "Detectron",
-            "stars": 26333,
+            "stars": 26332,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -1119,7 +1119,7 @@
             "open_issues": 126,
             "owner": "milesial",
             "repo": "Pytorch-UNet",
-            "stars": 11774,
+            "stars": 11773,
             "topics": [
               "convolutional-networks",
               "convolutional-neural-networks",
@@ -1455,7 +1455,7 @@
             "open_issues": 16,
             "owner": "LogosIntelligenceLab",
             "repo": "SETR",
-            "stars": 1109,
+            "stars": 1110,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -1675,7 +1675,7 @@
             "open_issues": 32,
             "owner": "TACJu",
             "repo": "TransFG",
-            "stars": 422,
+            "stars": 423,
             "topics": [
               "fine-grained-recognition"
             ]
@@ -2382,7 +2382,7 @@
             "open_issues": 360,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15294,
+            "stars": 15295,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -2744,7 +2744,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T17:44:54.880Z",
+    "last_updated": "2026-11-23T21:59:21.148Z",
     "original_repository_info": {
       "archived": false,
       "description": " Awesome-ComputerVision",
