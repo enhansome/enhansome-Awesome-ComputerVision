@@ -119,7 +119,7 @@
             "open_issues": 0,
             "owner": "google",
             "repo": "inception",
-            "stars": 879,
+            "stars": 878,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -136,11 +136,11 @@
             "id": 73328905,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-24T11:35:45Z",
+            "last_commit": "2026-11-25T11:36:08Z",
             "open_issues": 1263,
             "owner": "pytorch",
             "repo": "vision",
-            "stars": 18027,
+            "stars": 18030,
             "topics": [
               "computer-vision",
               "machine-learning"
@@ -277,7 +277,7 @@
             "open_issues": 279,
             "owner": "tensorflow",
             "repo": "tfjs-models",
-            "stars": 14813,
+            "stars": 14814,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -439,7 +439,7 @@
             "open_issues": 138,
             "owner": "google-research",
             "repo": "vision_transformer",
-            "stars": 12782,
+            "stars": 12783,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -481,7 +481,7 @@
             "open_issues": 41,
             "owner": "whai362",
             "repo": "PVT",
-            "stars": 1907,
+            "stars": 1908,
             "topics": [
               "backbone",
               "detection",
@@ -603,7 +603,7 @@
             "open_issues": 202,
             "owner": "microsoft",
             "repo": "Swin-Transformer",
-            "stars": 16080,
+            "stars": 16082,
             "topics": [
               "ade20k",
               "image-classification",
@@ -633,7 +633,7 @@
             "open_issues": 57,
             "owner": "facebookresearch",
             "repo": "ConvNeXt",
-            "stars": 6408,
+            "stars": 6409,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -654,7 +654,7 @@
             "open_issues": 62,
             "owner": "facebookresearch",
             "repo": "ConvNeXt-V2",
-            "stars": 2066,
+            "stars": 2068,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -1119,7 +1119,7 @@
             "open_issues": 126,
             "owner": "milesial",
             "repo": "Pytorch-UNet",
-            "stars": 11776,
+            "stars": 11778,
             "topics": [
               "convolutional-networks",
               "convolutional-neural-networks",
@@ -1190,8 +1190,8 @@
             "id": 140302908,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-24T10:58:32Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-25T11:25:40Z",
+            "open_issues": 35,
             "owner": "supervisely",
             "repo": "supervisely",
             "stars": 549,
@@ -2382,7 +2382,7 @@
             "open_issues": 360,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15298,
+            "stars": 15301,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -2603,7 +2603,7 @@
             "open_issues": 692,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22251,
+            "stars": 22252,
             "topics": [
               "beit",
               "beit-3",
@@ -2744,7 +2744,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T20:35:54.221Z",
+    "last_updated": "2026-11-25T19:52:18.328Z",
     "original_repository_info": {
       "archived": false,
       "description": " Awesome-ComputerVision",
