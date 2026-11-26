@@ -136,11 +136,11 @@
             "id": 73328905,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-25T11:36:08Z",
+            "last_commit": "2026-11-26T11:36:11Z",
             "open_issues": 1263,
             "owner": "pytorch",
             "repo": "vision",
-            "stars": 18030,
+            "stars": 18032,
             "topics": [
               "computer-vision",
               "machine-learning"
@@ -185,7 +185,7 @@
             "open_issues": 30,
             "owner": "liuzhuang13",
             "repo": "DenseNet",
-            "stars": 4872,
+            "stars": 4873,
             "topics": [
               "deep-learning"
             ]
@@ -439,7 +439,7 @@
             "open_issues": 138,
             "owner": "google-research",
             "repo": "vision_transformer",
-            "stars": 12783,
+            "stars": 12785,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -890,7 +890,7 @@
             "open_issues": 331,
             "owner": "facebookresearch",
             "repo": "Detectron",
-            "stars": 26332,
+            "stars": 26331,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -1119,7 +1119,7 @@
             "open_issues": 126,
             "owner": "milesial",
             "repo": "Pytorch-UNet",
-            "stars": 11778,
+            "stars": 11780,
             "topics": [
               "convolutional-networks",
               "convolutional-neural-networks",
@@ -2382,7 +2382,7 @@
             "open_issues": 360,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15301,
+            "stars": 15306,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -2600,10 +2600,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-09-21T03:27:00Z",
-            "open_issues": 692,
+            "open_issues": 691,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22252,
+            "stars": 22254,
             "topics": [
               "beit",
               "beit-3",
@@ -2744,7 +2744,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T19:52:18.328Z",
+    "last_updated": "2026-11-26T19:30:24.084Z",
     "original_repository_info": {
       "archived": false,
       "description": " Awesome-ComputerVision",
