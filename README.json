@@ -119,7 +119,7 @@
             "open_issues": 0,
             "owner": "google",
             "repo": "inception",
-            "stars": 878,
+            "stars": 876,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -136,11 +136,11 @@
             "id": 73328905,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-26T11:36:11Z",
+            "last_commit": "2026-11-27T11:36:04Z",
             "open_issues": 1263,
             "owner": "pytorch",
             "repo": "vision",
-            "stars": 18032,
+            "stars": 18034,
             "topics": [
               "computer-vision",
               "machine-learning"
@@ -164,7 +164,7 @@
             "open_issues": 7,
             "owner": "forresti",
             "repo": "SqueezeNet",
-            "stars": 2223,
+            "stars": 2222,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -185,7 +185,7 @@
             "open_issues": 30,
             "owner": "liuzhuang13",
             "repo": "DenseNet",
-            "stars": 4873,
+            "stars": 4874,
             "topics": [
               "deep-learning"
             ]
@@ -277,7 +277,7 @@
             "open_issues": 279,
             "owner": "tensorflow",
             "repo": "tfjs-models",
-            "stars": 14814,
+            "stars": 14815,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -325,7 +325,7 @@
             "open_issues": 16,
             "owner": "hujie-frank",
             "repo": "SENet",
-            "stars": 3655,
+            "stars": 3656,
             "topics": [
               "caffe",
               "gpu",
@@ -439,7 +439,7 @@
             "open_issues": 138,
             "owner": "google-research",
             "repo": "vision_transformer",
-            "stars": 12785,
+            "stars": 12786,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -460,7 +460,7 @@
             "open_issues": 20,
             "owner": "facebookresearch",
             "repo": "deit",
-            "stars": 4346,
+            "stars": 4345,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -890,7 +890,7 @@
             "open_issues": 331,
             "owner": "facebookresearch",
             "repo": "Detectron",
-            "stars": 26331,
+            "stars": 26330,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -1119,7 +1119,7 @@
             "open_issues": 126,
             "owner": "milesial",
             "repo": "Pytorch-UNet",
-            "stars": 11780,
+            "stars": 11782,
             "topics": [
               "convolutional-networks",
               "convolutional-neural-networks",
@@ -1190,8 +1190,8 @@
             "id": 140302908,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T11:25:40Z",
-            "open_issues": 35,
+            "last_commit": "2026-11-27T10:35:26Z",
+            "open_issues": 36,
             "owner": "supervisely",
             "repo": "supervisely",
             "stars": 549,
@@ -1220,7 +1220,7 @@
             "open_issues": 16,
             "owner": "yassouali",
             "repo": "pytorch-segmentation",
-            "stars": 1816,
+            "stars": 1815,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -1287,7 +1287,7 @@
             "open_issues": 16,
             "owner": "yassouali",
             "repo": "pytorch-segmentation",
-            "stars": 1816,
+            "stars": 1815,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -1863,7 +1863,7 @@
             "open_issues": 10,
             "owner": "facebookresearch",
             "repo": "low-shot-shrink-hallucinate",
-            "stars": 309,
+            "stars": 310,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -1909,7 +1909,7 @@
             "open_issues": 7,
             "owner": "tristandeleu",
             "repo": "ntm-one-shot",
-            "stars": 422,
+            "stars": 421,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -2382,7 +2382,7 @@
             "open_issues": 360,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15306,
+            "stars": 15311,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:14.955Z"
@@ -2603,7 +2603,7 @@
             "open_issues": 691,
             "owner": "microsoft",
             "repo": "unilm",
-            "stars": 22254,
+            "stars": 22255,
             "topics": [
               "beit",
               "beit-3",
@@ -2744,7 +2744,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T19:30:24.084Z",
+    "last_updated": "2026-11-27T19:25:30.882Z",
     "original_repository_info": {
       "archived": false,
       "description": " Awesome-ComputerVision",
